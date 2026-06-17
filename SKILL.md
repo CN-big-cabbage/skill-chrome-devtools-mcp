@@ -1,11 +1,15 @@
 ---
 name: chrome-devtools-mcp
 description: Chrome DevTools MCP 服务器，让 AI 编码助手（Claude Code、Cursor、Copilot）直接控制和调试真实 Chrome 浏览器，实现截图、性能分析、网络请求检查、控制台调试和自动化操作
-version: 0.1.0
+version: 0.1.1
 metadata:
-  openclaw_requires: ">=1.0.0"
-  emoji: 🔧
-  homepage: https://github.com/ChromeDevTools/chrome-devtools-mcp
+  openclaw:
+    requires:
+      bins:
+        - node
+        - npx
+    emoji: 🔧
+    homepage: https://github.com/ChromeDevTools/chrome-devtools-mcp
 ---
 
 # chrome-devtools-mcp — AI 浏览器调试与自动化 MCP 工具
@@ -102,3 +106,4 @@ code --add-mcp '{"name":"chrome-devtools","command":"npx","args":["-y","chrome-d
 - 工具参考：https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/docs/tool-reference.md
 - Slim 工具参考：https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/docs/slim-tool-reference.md
 - 故障排查：https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/docs/troubleshooting.md
+
